@@ -1,0 +1,43 @@
+/* --- TURKCELL İLHAMLI KURUMSAL STİL REHBERİ --- */
+
+/* 1. Global Font: Modern ve Temiz (Inter/Roboto placeholder) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  /* 2. Renk Paleti (image_68fc23.png'den alınmıştır) */
+  --tc-blue: #0056D2;       /* Ana Mavi */
+  --tc-dark-blue: #003D99;  /* Menü/Link Mavisi */
+  --tc-yellow: #FFCC00;     /* Aksiyon Sarı'sı */
+  --tc-gray-bg: #F5F5F5;    /* Açık Gri Arka Plan */
+  --tc-dark-gray: #333333;  /* Ana Metin Siyahı */
+  --tc-light-gray: #757575; /* Alt Metin Grisi */
+  
+  --global-font: 'Inter', sans-serif;
+}
+
+/* 3. Global Sıfırlama ve Temel Ayarlar */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--global-font);
+  background-color: #FFFFFF;
+  color: var(--tc-dark-gray);
+  line-height: 1.5;
+}
+
+a { text-decoration: none; color: inherit; transition: color 0.3s ease; }
+button { font-family: var(--global-font); cursor: pointer; transition: background-color 0.3s ease; }
+input { font-family: var(--global-font); }
+
+/* Profesyonel Buton Kalıbı */
+.tc-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  font-size: 14px;
+}
+.tc-btn-primary { background-color: var(--tc-blue); color: #FFFFFF; }
+.tc-btn-primary:hover { background-color: var(--tc-dark-blue); }
+.tc-btn-secondary { background-color: var(--tc-yellow); color: var(--tc-dark-gray); }
+.tc-btn-secondary:hover { background-color: #e6b800; }
